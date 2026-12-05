@@ -250,7 +250,7 @@ function gerarTermo() {
   const paragrafo =
     tipo === "RECESSO"
       ? "Tratando-se de recesso, o período informado corresponde ao intervalo compreendido entre o Natal e Ano Novo."
-      : "Tratando-se de férias, o período informado refere-se a afastamento regular de até 30 dias, fora do recesso.";
+      : "Tratando-se de férias, o período informado refere-se a afastamento regular de até 15 dias, fora do recesso.";
 
   let texto = TEMPLATE_TERMO
     .replaceAll("{{LOGO_ESQ}}", LOGO_ESQUERDA_URL)
